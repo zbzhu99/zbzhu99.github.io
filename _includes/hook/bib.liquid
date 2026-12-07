@@ -1,0 +1,8 @@
+{%- comment -%}
+  al-folio bib hook: runs for every entry with `entry` in scope.
+  On the home page, show the one-line TL;DR under the venue line.
+  (Appended to `entryyear` so it lands after "Venue, 2026".)
+{%- endcomment -%}
+{%- if page.layout == 'home' and entry.tldr -%}
+  {%- capture entryyear -%}{{ entryyear }}<span class="zb-tldr">{{ entry.tldr }}</span>{%- endcapture -%}
+{%- endif -%}

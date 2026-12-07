@@ -1,0 +1,52 @@
+# Newest first. `kind: education` gets its own marker color on the timeline.
+
+- org: "Shanghai Artificial Intelligence Laboratory"
+  url: "https://www.shlab.org.cn/"
+  location: "Shanghai, China"
+  roles:
+    - title: "Researcher"
+      dates: "Oct. 2026 – Present"
+      current: true
+    - title: "Research Intern"
+      dates: "May 2026 – Sep. 2026"
+
+- org: "ByteDance Seed"
+  url: "https://seed.bytedance.com/"
+  location: "Beijing, China"
+  roles:
+    - title: "Research Intern"
+      dates: "Apr. 2025 – Apr. 2026"
+      desc: "Worked on sim-to-real policy transfer and online adaptation of large manipulation models. Built a scalable data flywheel that bridges policy evaluation and human data collection, enabling continuous improvement of manipulation policies in the wild."
+
+- org: "LinS Lab, National University of Singapore"
+  url: "https://linsats.github.io/"
+  location: "Singapore"
+  roles:
+    - title: "Visiting Scholar"
+      dates: "Oct. 2024 – Apr. 2025"
+      desc: "Worked on reinforcement learning for vision-language-action models."
+
+- org: "Shanghai Jiao Tong University"
+  url: "https://en.sjtu.edu.cn/"
+  location: "Shanghai, China"
+  kind: education
+  roles:
+    - title: "Ph.D. in Computer Science and Engineering"
+      dates: "Sep. 2021 – Sep. 2026"
+      desc: "Advised by <a href=\"http://apex.sjtu.edu.cn/members/yyu\">Prof. Yong Yu</a> and <a href=\"http://wnzhang.net/\">Prof. Weinan Zhang</a>."
+
+- org: "Huawei Noah's Ark Lab"
+  location: "Shenzhen, China"
+  roles:
+    - title: "Research Intern"
+      dates: "Jun. 2020 – Jun. 2021"
+      desc: "Worked on imitation learning and reinforcement learning for autonomous driving simulation."
+
+- org: "Sichuan University"
+  url: "https://en.scu.edu.cn/"
+  location: "Chengdu, China"
+  kind: education
+  roles:
+    - title: "B.S. in Computer Science and Engineering"
+      dates: "Sep. 2017 – Jun. 2021"
+      desc: "GPA 3.91/4.0, ranked 1st of 15. Advised by <a href=\"http://scubrl.org/qjzhao\">Prof. Qijun Zhao</a>."

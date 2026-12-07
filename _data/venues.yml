@@ -1,0 +1,33 @@
+# Venue abbreviation badges shown next to each publication.
+"ICML":
+  url: https://icml.cc/
+  color: "#2563eb"
+
+"ICLR":
+  url: https://iclr.cc/
+  color: "#0f766e"
+
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#7c3aed"
+
+"CoRL":
+  url: https://www.corl.org/
+  color: "#db2777"
+
+"IROS":
+  color: "#ea580c"
+
+"TOIS":
+  url: https://dl.acm.org/journal/tois
+  color: "#0369a1"
+
+"DAI":
+  color: "#4d7c0f"
+
+"ACCV":
+  color: "#b45309"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"

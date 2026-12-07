@@ -1,0 +1,23 @@
+# Reviewing service, grouped by field. Rendered as compact venue chips on the home page.
+# `note` adds a gold badge after the venue (e.g., reviewer awards).
+reviewer:
+  - label: "ML conferences"
+    venues:
+      - name: "ICML"
+        note: "Gold Reviewer 2026"
+      - name: "NeurIPS"
+        note: "Top Reviewer 2024"
+      - name: "ICLR"
+      - name: "AISTATS"
+  - label: "Robotics conferences"
+    venues:
+      - name: "ICRA"
+      - name: "IROS"
+      - name: "RSS"
+  - label: "Journals"
+    venues:
+      - name: "IEEE TPAMI"
+      - name: "IEEE TMC"
+      - name: "TMLR"
+      - name: "IEEE TETCI"
+      - name: "IEEE RA-L"

@@ -1,0 +1,741 @@
+/*******************************************************************************
+ * Site-specific styling for zbzhu99.github.io
+ * Warm paper palette: off-white paper, ink text, terracotta accent.
+ * Loaded last from assets/css/main.scss, so rules here win over theme defaults.
+ ******************************************************************************/
+
+/* ---------- Tokens ---------- */
+:root {
+  --zb-paper: #f7f3ec;
+  --zb-surface: #fffdf8;
+  --zb-ink: #24211d;
+  --zb-ink-soft: #57514a;
+  --zb-ink-faint: #8b8479;
+  --zb-rule: #e5ddd0;
+  --zb-accent: #b5452c;
+  --zb-accent-soft: #f5e2da;
+  --zb-gold: #9a6410;
+  --zb-gold-soft: #f6ead2;
+  --zb-sage: #5d7a5e;
+  --zb-sage-soft: #e3ebe1;
+  --zb-shadow: 0 1px 2px rgba(60, 40, 20, 0.04), 0 10px 30px -12px rgba(60, 40, 20, 0.14);
+
+  --zb-display: "Fraunces", "Iowan Old Style", "Songti SC", Georgia, serif;
+  --zb-text: "IBM Plex Sans", -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --zb-radius: 12px;
+
+  --global-bg-color: var(--zb-paper);
+  --global-card-bg-color: var(--zb-surface);
+  --global-text-color: var(--zb-ink);
+  --global-text-color-light: var(--zb-ink-faint);
+  --global-theme-color: var(--zb-accent);
+  --global-hover-color: var(--zb-accent);
+  --global-hover-text-color: var(--zb-surface);
+  --global-divider-color: var(--zb-rule);
+  --global-highlight-color: var(--zb-accent);
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: var(--zb-ink-faint);
+  --global-footer-link-color: var(--zb-accent);
+  --global-code-bg-color: rgba(181, 69, 44, 0.06);
+}
+
+html[data-theme="dark"] {
+  --zb-paper: #191714;
+  --zb-surface: #221f1b;
+  --zb-ink: #ece5d8;
+  --zb-ink-soft: #c2b9aa;
+  --zb-ink-faint: #8f877b;
+  --zb-rule: #35302a;
+  --zb-accent: #e48a6c;
+  --zb-accent-soft: #3a2620;
+  --zb-gold: #e4b25e;
+  --zb-gold-soft: #3a2e17;
+  --zb-sage: #9cbf9b;
+  --zb-sage-soft: #233024;
+  --zb-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px -12px rgba(0, 0, 0, 0.5);
+
+  --global-bg-color: var(--zb-paper);
+  --global-card-bg-color: var(--zb-surface);
+  --global-text-color: var(--zb-ink);
+  --global-text-color-light: var(--zb-ink-faint);
+  --global-theme-color: var(--zb-accent);
+  --global-hover-color: var(--zb-accent);
+  --global-hover-text-color: var(--zb-paper);
+  --global-divider-color: var(--zb-rule);
+  --global-highlight-color: var(--zb-accent);
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: var(--zb-ink-faint);
+  --global-footer-link-color: var(--zb-accent);
+}
+
+/* ---------- Base ---------- */
+body {
+  font-family: var(--zb-text);
+  font-size: 0.97rem;
+  line-height: 1.6;
+  color: var(--zb-ink);
+  background: var(--zb-paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+.post-title {
+  font-family: var(--zb-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: var(--zb-accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--zb-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+::selection {
+  background: var(--zb-accent-soft);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: color-mix(in srgb, var(--zb-paper) 85%, transparent) !important;
+  backdrop-filter: saturate(1.4) blur(12px);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  border-bottom: 1px solid var(--zb-rule) !important;
+  opacity: 1;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-brand .font-weight-bold {
+  font-family: var(--zb-display);
+  font-size: 1.25rem;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  color: var(--zb-ink) !important;
+}
+
+.navbar .navbar-brand {
+  color: var(--zb-accent) !important;
+}
+
+.navbar .navbar-brand:hover {
+  text-decoration: none;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: var(--zb-ink-soft) !important;
+}
+
+.navbar .nav-item.active > .nav-link,
+.navbar .nav-link:hover {
+  color: var(--zb-accent) !important;
+}
+
+/* ---------- Generic page header (publications page) ---------- */
+.post-header .post-title {
+  font-weight: 600;
+  font-size: 2rem;
+  text-transform: capitalize;
+  color: var(--zb-ink);
+}
+
+.post-header .post-description {
+  color: var(--zb-ink-faint);
+}
+
+/* =============================================================================
+ * Home page (compact single column)
+ * ========================================================================== */
+.zb-home {
+  padding: 1.6rem 0 1rem;
+}
+
+/* ---------- Header ---------- */
+.zb-head {
+  margin-bottom: 1rem;
+}
+
+.zb-name {
+  margin: 0;
+  font-size: 2.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--zb-ink);
+}
+
+.zb-role {
+  margin: 0.3rem 0 0;
+  font-size: 1rem;
+  color: var(--zb-ink-faint);
+}
+
+.zb-role a {
+  font-weight: 500;
+}
+
+/* ---------- Intro: bio + floating portrait ---------- */
+.zb-portrait {
+  float: right;
+  width: 180px;
+  margin: 0.2rem 0 0.8rem 1.8rem;
+  text-align: center;
+}
+
+.zb-portrait img {
+  width: 180px;
+  height: 225px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 10px;
+  border: 1px solid var(--zb-rule);
+  box-shadow: var(--zb-shadow);
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.zb-portrait img:hover {
+  transform: translateY(-3px);
+}
+
+html[data-theme="dark"] .zb-portrait img {
+  filter: brightness(0.95);
+}
+
+.zb-portrait figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.82rem;
+  color: var(--zb-ink-faint);
+}
+
+.zb-portrait figcaption i {
+  margin-right: 0.25rem;
+  color: var(--zb-accent);
+}
+
+.zb-bio p {
+  margin: 0 0 0.75rem;
+}
+
+.zb-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.zb-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--zb-ink-soft);
+  background: var(--zb-surface);
+  border: 1px solid var(--zb-rule);
+  border-radius: 999px;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.zb-links a:hover {
+  text-decoration: none;
+  color: var(--zb-accent);
+  border-color: var(--zb-accent);
+  transform: translateY(-1px);
+}
+
+/* ---------- Sections ---------- */
+.zb-section {
+  margin-top: 2rem;
+}
+
+.zb-section-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--zb-ink);
+  border-bottom: 1px solid var(--zb-rule);
+}
+
+.zb-section-title > a {
+  color: inherit;
+}
+
+.zb-section-title > a:hover {
+  color: var(--zb-accent);
+  text-decoration: none;
+}
+
+.zb-section-note {
+  font-family: var(--zb-text);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--zb-ink-faint);
+}
+
+/* ---------- Experience timeline ---------- */
+ol.zb-timeline {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+ol.zb-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background: var(--zb-rule);
+}
+
+.zb-tl-item {
+  position: relative;
+  padding: 0 0 0.95rem 1.6rem;
+}
+
+.zb-tl-item:last-child {
+  padding-bottom: 0;
+}
+
+.zb-tl-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.45rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--zb-accent);
+  box-shadow: 0 0 0 3px var(--zb-paper);
+}
+
+.zb-tl-item.is-education::before {
+  background: var(--zb-sage);
+}
+
+.zb-tl-item.is-current::before {
+  animation: zb-pulse 2.4s ease-out infinite;
+}
+
+@keyframes zb-pulse {
+  0% {
+    box-shadow:
+      0 0 0 3px var(--zb-paper),
+      0 0 0 3px color-mix(in srgb, var(--zb-accent) 45%, transparent);
+  }
+  80%,
+  100% {
+    box-shadow:
+      0 0 0 3px var(--zb-paper),
+      0 0 0 10px transparent;
+  }
+}
+
+.zb-tl-head,
+.zb-tl-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+
+.zb-tl-org {
+  font-weight: 600;
+}
+
+.zb-tl-org a {
+  color: var(--zb-ink);
+}
+
+.zb-tl-org a:hover {
+  color: var(--zb-accent);
+}
+
+.zb-tl-loc,
+.zb-tl-dates {
+  font-size: 0.82rem;
+  color: var(--zb-ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.zb-tl-title {
+  font-size: 0.92rem;
+  color: var(--zb-ink-soft);
+}
+
+.zb-tl-role + .zb-tl-role {
+  margin-top: 0.3rem;
+}
+
+.zb-tl-desc {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--zb-ink-faint);
+}
+
+/* ---------- Service ---------- */
+.zb-service {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+.zb-service li {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.3rem 0;
+}
+
+.zb-service-label {
+  font-weight: 600;
+  color: var(--zb-ink);
+}
+
+.zb-venues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.zb-venue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.05rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--zb-ink-soft);
+  background: var(--zb-surface);
+  border: 1px solid var(--zb-rule);
+  border-radius: 999px;
+}
+
+.zb-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-right: -0.35rem;
+  padding: 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 999px;
+  color: var(--zb-gold);
+  background: var(--zb-gold-soft);
+}
+
+/* =============================================================================
+ * Publications (home + /publications/)
+ * ========================================================================== */
+.publications ol.bibliography {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.publications ol.bibliography li {
+  min-width: 0;
+  margin: 0;
+  padding: 0.75rem 0.95rem;
+  background: var(--zb-surface);
+  border: 1px solid var(--zb-rule);
+  border-radius: var(--zb-radius);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.publications ol.bibliography li:hover {
+  border-color: color-mix(in srgb, var(--zb-accent) 45%, var(--zb-rule));
+  box-shadow: var(--zb-shadow);
+  transform: translateY(-2px);
+}
+
+.publications ol.bibliography li .abbr abbr.badge {
+  display: inline-block;
+  width: auto !important;
+  min-width: 4rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px !important;
+  background-color: var(--zb-accent-soft) !important;
+  font-family: var(--zb-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: none;
+}
+
+.publications ol.bibliography li .abbr abbr.badge,
+.publications ol.bibliography li .abbr abbr.badge a {
+  color: var(--zb-accent) !important;
+}
+
+/* No preview thumbnails yet: let the text column use the remaining card width */
+@media (min-width: 576px) {
+  .publications ol.bibliography li .row > .col-sm-8 {
+    flex: 0 0 83.333%;
+    max-width: 83.333%;
+  }
+}
+
+.publications ol.bibliography li .abbr abbr.badge,
+.publications ol.bibliography li .abbr abbr.badge.w-100 {
+  display: inline-block !important;
+  width: fit-content !important;
+}
+
+.publications ol.bibliography li div.hidden {
+  border-color: transparent !important;
+}
+
+.publications ol.bibliography li div.hidden.open {
+  border: 1px solid var(--zb-rule) !important;
+  border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+  .publications ol.bibliography li .abbr {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.publications ol.bibliography li .title {
+  font-family: var(--zb-display);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 0.15rem;
+  color: var(--zb-ink);
+}
+
+.publications ol.bibliography li .author {
+  font-size: 0.9rem;
+  color: var(--zb-ink-faint);
+}
+
+.publications ol.bibliography li .author em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--zb-ink);
+  border-bottom: none;
+}
+
+.publications ol.bibliography li .author .more-authors {
+  color: var(--zb-accent);
+  border-bottom: 1px dashed currentColor;
+}
+
+.publications ol.bibliography li .periodical {
+  font-size: 0.88rem;
+  color: var(--zb-ink-faint);
+}
+
+.publications ol.bibliography li .periodical em {
+  font-style: normal;
+}
+
+.zb-tldr {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--zb-ink-soft);
+}
+
+.publications ol.bibliography li .links a.btn {
+  margin: 0.4rem 0.3rem 0 0;
+  padding: 0.05rem 0.6rem !important;
+  font-size: 0.78rem !important;
+  font-weight: 500;
+  border-radius: 999px !important;
+  color: var(--zb-ink-soft) !important;
+  background: transparent;
+  border: 1px solid var(--zb-rule) !important;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.publications ol.bibliography li .links a.btn:hover {
+  color: var(--zb-accent) !important;
+  border-color: var(--zb-accent) !important;
+  background: var(--zb-accent-soft);
+}
+
+.publications ol.bibliography li .links a.award.btn {
+  color: var(--zb-gold) !important;
+  background: var(--zb-gold-soft);
+  border-color: color-mix(in srgb, var(--zb-gold) 40%, transparent) !important;
+}
+
+.publications ol.bibliography li .links a.award.btn::before {
+  content: "\f091";
+  font-family: "Font Awesome 7 Free", "Font Awesome 6 Free";
+  font-weight: 900;
+  margin-right: 0.35rem;
+}
+
+.publications ol.bibliography li .hidden pre {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.publications ol.bibliography li .hidden pre,
+.publications ol.bibliography li .abstract p {
+  font-size: 0.9rem;
+}
+
+#bibsearch::placeholder {
+  color: var(--zb-ink-faint);
+  opacity: 1;
+}
+
+/* Year headers on /publications/ */
+.publications h2.bibliography {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  float: none !important;
+  text-align: left !important;
+  margin: 1.4rem 0 0.7rem !important;
+  border-top: none !important;
+  font-family: var(--zb-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--zb-ink);
+}
+
+.publications h2.bibliography::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--zb-rule);
+}
+
+/* Bib filter input */
+#bibsearch {
+  border-radius: 999px !important;
+  padding: 0.45rem 1.1rem !important;
+  border: 1px solid var(--zb-rule) !important;
+  background: var(--zb-surface) !important;
+  color: var(--zb-ink) !important;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#bibsearch:focus {
+  outline: none;
+  border-color: var(--zb-accent) !important;
+  box-shadow: 0 0 0 4px var(--zb-accent-soft);
+}
+
+/* ---------- Footer ---------- */
+footer,
+footer.sticky-bottom,
+footer.fixed-bottom {
+  background: transparent !important;
+  color: var(--zb-ink-faint) !important;
+  border-top: 1px solid var(--zb-rule);
+}
+
+footer a {
+  color: var(--zb-accent) !important;
+}
+
+/* ---------- Entrance animation ---------- */
+.zb-head,
+.zb-intro,
+.zb-section {
+  animation: zb-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+.zb-intro {
+  animation-delay: 0.05s;
+}
+
+.zb-section {
+  animation-delay: 0.1s;
+}
+
+@keyframes zb-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+  .zb-name {
+    font-size: 1.9rem;
+  }
+
+  .zb-portrait {
+    width: 110px;
+    margin: 0 0 0.5rem 1rem;
+  }
+
+  .zb-portrait img {
+    width: 110px;
+    height: 138px;
+  }
+
+  .zb-portrait figcaption {
+    display: none;
+  }
+
+  .zb-service li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .publications ol.bibliography li .abbr {
+    margin-bottom: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

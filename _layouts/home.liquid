@@ -1,0 +1,90 @@
+---
+layout: default
+---
+{%- comment -%}
+  Home page layout (site-local, not a gem override). Compact single column.
+  Sections: header + bio (page content) with floating portrait, selected publications, experience, service.
+  Data: page.hero (front matter), _data/experience.yml, _data/service.yml, _bibliography/papers.bib.
+{%- endcomment -%}
+{%- assign h = page.hero -%}
+<div class="zb-home">
+  <header class="zb-head">
+    <h1 class="zb-name">{{ site.first_name }} {{ site.last_name }}</h1>
+    <p class="zb-role">
+      {{ h.position }} &nbsp;·&nbsp; <a href="{{ h.affiliation_url }}">{{ h.affiliation }}</a>
+    </p>
+  </header>
+
+  <section class="zb-intro clearfix">
+    <figure class="zb-portrait">
+      <img src="{{ h.portrait | prepend: 'assets/img/' | relative_url }}" alt="Portrait of {{ site.first_name }} {{ site.last_name }}" width="180" height="225">
+      <figcaption>
+        <i class="fa-solid fa-location-dot"></i>
+        {{ h.location }}
+      </figcaption>
+    </figure>
+    <div class="zb-bio">{{ content }}</div>
+    <ul class="zb-links">
+      <li>
+        <a href="mailto:{{ site.data.socials.email }}" title="Email"><i class="fa-solid fa-envelope"></i>Email</a>
+      </li>
+      <li>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" title="Google Scholar"
+          ><i class="ai ai-google-scholar"></i>Scholar</a
+        >
+      </li>
+      <li>
+        <a href="https://github.com/{{ site.data.socials.github_username }}" title="GitHub"><i class="fa-brands fa-github"></i>GitHub</a>
+      </li>
+      <li>
+        <a href="https://orcid.org/{{ site.data.socials.orcid_id }}" title="ORCID"><i class="ai ai-orcid"></i>ORCID</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="zb-section" id="selected-publications">
+    <h2 class="zb-section-title">
+      <a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
+      <span class="zb-section-note">* equal contribution &nbsp;·&nbsp; <a href="{{ '/publications/' | relative_url }}">full list →</a></span>
+    </h2>
+    {% include selected_papers.liquid %}
+  </section>
+
+  <section class="zb-section" id="experience">
+    <h2 class="zb-section-title">Experience</h2>
+    <ol class="zb-timeline">
+      {%- for e in site.data.experience %}
+        <li class="zb-tl-item{% if e.kind == 'education' %} is-education{% endif %}{% if e.roles[0].current %} is-current{% endif %}">
+          <div class="zb-tl-head">
+            <span class="zb-tl-org">{% if e.url %}<a href="{{ e.url }}">{{ e.org }}</a>{% else %}{{ e.org }}{% endif %}</span>
+            <span class="zb-tl-loc">{{ e.location }}</span>
+          </div>
+          {%- for r in e.roles %}
+            <div class="zb-tl-role">
+              <div class="zb-tl-title">
+                <span>{{ r.title }}</span><span class="zb-tl-dates">{{ r.dates }}</span>
+              </div>
+              {%- if r.desc %}<div class="zb-tl-desc">{{ r.desc }}</div>{% endif %}
+            </div>
+          {%- endfor %}
+        </li>
+      {%- endfor %}
+    </ol>
+  </section>
+
+  <section class="zb-section" id="service">
+    <h2 class="zb-section-title">Reviewing Service</h2>
+    <ul class="zb-service">
+      {%- for g in site.data.service.reviewer %}
+        <li>
+          <span class="zb-service-label">{{ g.label }}</span>
+          <span class="zb-venues">
+            {%- for v in g.venues -%}
+              <span class="zb-venue">{{ v.name }}{% if v.note %}<span class="zb-tag"><i class="fa-solid fa-medal"></i> {{ v.note }}</span>{% endif %}</span>
+            {%- endfor -%}
+          </span>
+        </li>
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

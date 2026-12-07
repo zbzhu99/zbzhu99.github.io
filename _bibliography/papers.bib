@@ -1,0 +1,218 @@
+---
+---
+
+@inproceedings{su2026wog,
+  abbr      = {ICML},
+  title     = {World Guidance: World Modeling in Condition Space for Action Generation},
+  author    = {Su, Yue and Chen, Sijin and Shi, Haixin and Liu, Mingyu and Zhang, Zhengshen and Huang, Ningyuan and Zhong, Weiheng and Zhu, Zhengbang and Liu, Yuxiao and Liu, Xihui},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026},
+  abstract  = {We propose WoG, a framework that maps future observations into compact conditions within the action inference pipeline of VLA models. By training the model to simultaneously predict these future conditions alongside actions, WoG achieves effective world modeling in the condition space, enabling fine-grained action generation with superior generalization across simulation and real-world tasks.},
+  arxiv     = {2602.22010},
+  code      = {https://github.com/Selen-Suyue/WoG},
+  website   = {https://selen-suyue.github.io/WoGNet},
+  tldr        = {WoG maps future observations into compact conditions inside a VLA's action pipeline, so the model learns to predict them alongside actions and gains world modeling in condition space.},
+  bibtex_show = {true}
+}
+
+@inproceedings{guo2026rad,
+  abbr      = {ICML},
+  title     = {RAD: Retrieval High-quality Demonstrations to Enhance Decision-making},
+  author    = {Guo, Lu and Shan, Yixiang and Zhu, Zhengbang and Liang, Qifan and Song, Lichang and Long, Ting and Zhang, Weinan and Chang, Yi},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026},
+  abstract  = {We propose RAD, a retrieval-augmented diffusion framework for offline RL that dynamically retrieves high-return states as planning targets and generates trajectories toward them, enabling flexible trajectory stitching and stronger generalization under sparse offline data.},
+  arxiv     = {2507.15356},
+  tldr        = {A retrieval-augmented diffusion framework for offline RL that retrieves high-return states as planning targets and generates trajectories toward them.},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhang2026falcon,
+  abbr      = {ICLR},
+  title     = {From Spatial to Actions: Grounding Vision-Language-Action Model in Spatial Foundation Priors},
+  author    = {Zhang, Zhengshen and Li, Hao and Dai, Yalun and Zhu, Zhengbang and Zhou, Lei and Liu, Chenchen and Wang, Dong and Tay, Francis EH and Chen, Sijin and Liu, Ziwei and Liu, Yuxiao and Li, Xinghang and Zhou, Pan},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  abstract  = {We propose FALCON, a vision-language-action model that injects rich 3D spatial tokens from spatial foundation models into the action head, enabling robust geometric reasoning from RGB input alone. FALCON introduces an Embodied Spatial Model for optional depth and pose fusion and a Spatial-Enhanced Action Head for direct spatial integration, achieving state-of-the-art performance across simulation and real-world tasks with strong generalization.},
+  arxiv     = {2510.17439},
+  website   = {https://falcon-vla.github.io},
+  tldr        = {FALCON injects 3D spatial tokens from spatial foundation models into the action head, giving a VLA robust geometric reasoning from RGB input alone.},
+  bibtex_show = {true}
+}
+
+@inproceedings{liu2026cdm,
+  abbr       = {ICLR},
+  title      = {Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots},
+  author     = {Liu*, Minghuan and Zhu*, Zhengbang and Han*, Xiaoshen and Hu*, Peng and Lin, Haotong and Li, Xinyao and Chen, Jingxiao and Xu, Jiafeng and Yang, Yichu and Lin, Yunfeng and Li, Xinghang and Yu, Yong and Zhang, Weinan and Kong, Tao and Kang, Bingyi},
+  booktitle  = {International Conference on Learning Representations (ICLR)},
+  year       = {2026},
+  abstract   = {We propose Camera Depth Models (CDMs), a plugin for depth cameras that fuses RGB and raw depth to output accurate, denoised metric depth. We demonstrate that, for the first time, a policy trained on raw simulated depth, without the need for adding noise or real-world fine-tuning, generalizes seamlessly to real-world robots on two challenging long-horizon tasks with little to no performance degradation.},
+  arxiv      = {2509.02530},
+  code       = {https://github.com/ByteDance-Seed/manip-as-in-sim-suite},
+  website    = {https://manipulation-as-in-simulation.github.io},
+  annotation = {* Equal contribution},
+  tldr        = {Camera Depth Models turn noisy depth cameras into accurate metric depth sensors, so policies trained on raw simulated depth transfer to real robots without noise injection or real-world fine-tuning.},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@inproceedings{chen2026rhino,
+  abbr       = {IROS},
+  title      = {RHINO: Learning Real-Time Humanoid-Human-Object Interaction from Human Demonstrations},
+  author     = {Chen*, Jingxiao and Li*, Xinyao and Cao*, Jiahang and Zhu, Zhengbang and Dong, Wentao and Liu, Minghuan and Wen, Ying and Yu, Yong and Zhang, Liqing and Zhang, Weinan},
+  booktitle  = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year       = {2026},
+  abstract   = {We propose RHINO, a hierarchical learning framework that enables humanoid robots to react in real time to human instructions and interactions. RHINO integrates reactive motion, instruction-based manipulation, and safety across multiple human signal modalities.},
+  arxiv      = {2502.13134},
+  code       = {https://github.com/TimerChen/RHINO},
+  website    = {https://humanoid-interaction.github.io},
+  annotation = {* Equal contribution},
+  tldr        = {A hierarchical framework that lets humanoid robots react in real time to human instructions and interactions across multiple signal modalities.},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhang2025drivegen,
+  abbr      = {IROS},
+  title     = {DriveGen: Towards Infinite Diverse Traffic Scenarios with Large Models},
+  author    = {Zhang, Shenyu and Tian, Jiaguo and Zhu, Zhengbang and Huang, Shan and Yang, Jucheng and Zhang, Weinan},
+  booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year      = {2025},
+  abstract  = {We propose DriveGen, a traffic simulation framework that leverages large models to generate diverse and realistic driving scenarios. DriveGen integrates LLM-based asset generation, a diffusion planner for trajectories, and automatic corner case synthesis to improve downstream autonomous driving algorithms.},
+  arxiv     = {2503.05808},
+  tldr        = {A traffic simulation framework that uses large models for asset generation, a diffusion planner for trajectories, and automatic corner-case synthesis.},
+  bibtex_show = {true}
+}
+
+@inproceedings{liang2025rgp,
+  abbr      = {ICLR},
+  title     = {Reconstruction-Guided Policy: Enhancing Decision-Making through Agent-Wise State Consistency},
+  author    = {Liang, Qifan and Shan, Yixiang and Liu, Haipeng and Zhu, Zhengbang and Long, Ting and Zhang, Weinan and Tian, Yuan},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  abstract  = {We propose Reconstruction-Guided Policy (RGP), a novel approach to address partial observability in multi-agent reinforcement learning. Unlike prior methods that rely on dimensional-wise states, RGP reconstructs agent-wise states to capture inter-agent relationships, ensuring consistency between training and execution.},
+  html      = {https://openreview.net/forum?id=Y8L5RB4GWb},
+  tldr        = {RGP reconstructs agent-wise states to capture inter-agent relationships in partially observable MARL, keeping training and execution consistent.},
+  bibtex_show = {true}
+}
+
+@inproceedings{shan2025cdiffuser,
+  abbr      = {ICLR},
+  title     = {Contrastive Diffuser: Planning Towards High Return States via Contrastive Learning},
+  author    = {Shan, Yixiang and Zhu, Zhengbang and Long, Ting and Liang, Qifan and Chang, Yi and Zhang, Weinan and Yin, Liang},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  abstract  = {We propose a novel method called CDiffuser, which devises a return contrast mechanism to pull the states in trajectories generated by the diffusion planner towards high-return states while pushing them away from low-return states.},
+  arxiv     = {2402.02772},
+  tldr        = {CDiffuser pulls states in generated trajectories toward high-return states and away from low-return ones with a return-contrast mechanism.},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhu2024madiff,
+  abbr      = {NeurIPS},
+  title     = {MADiff: Offline Multi-agent Learning with Diffusion Models},
+  author    = {Zhu, Zhengbang and Liu, Minghuan and Mao, Liyuan and Kang, Bingyi and Xu, Minkai and Yu, Yong and Ermon, Stefano and Zhang, Weinan},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2024},
+  abstract  = {We propose MADiff, a novel generative multi-agent learning framework with an attention-based diffusion model to model the complex coordination among behaviors of multiple diffusion agents.},
+  arxiv     = {2305.17330},
+  code      = {https://github.com/zbzhu99/madiff},
+  tldr        = {A generative multi-agent learning framework whose attention-based diffusion model captures the coordination among agents' behaviors.},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@inproceedings{li2024diffstitch,
+  abbr      = {ICML},
+  title     = {DiffStitch: Boosting Offline Reinforcement Learning with Diffusion-based Trajectory Stitching},
+  author    = {Li, Guanghe and Shan, Yixiang and Zhu, Zhengbang and Long, Ting and Zhang, Weinan},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2024},
+  abstract  = {We introduce Diffusion-based Trajectory Stitching (DiffStitch), a novel data augmentation technique for offline RL. DiffStitch is the first method that generates sub-trajectories to stitch any two trajectories in the dataset.},
+  arxiv     = {2402.02439},
+  code      = {https://github.com/guangheli12/DiffStitch},
+  tldr        = {A data augmentation method for offline RL that generates sub-trajectories to stitch any two trajectories in the dataset.},
+  bibtex_show = {true}
+}
+
+@article{zhu2024tois,
+  abbr      = {TOIS},
+  title     = {Understanding or Manipulation: Rethinking Online Performance Gains of Modern Recommender Systems},
+  author    = {Zhu, Zhengbang and Qin, Rongjun and Huang, Junjie and Dai, Xinyi and Yu, Yang and Yu, Yong and Zhang, Weinan},
+  journal   = {ACM Transactions on Information Systems (TOIS)},
+  year      = {2024},
+  abstract  = {We put forward the potential issue of manipulations on user preference in current recommendation systems, and propose a general and configurable framework named Mirror that can quantify the degree of such manipulations. We have observed that more clicks from users do not necessarily mean a better understanding of user preference, but ends in prompting users to choose more documents they initially did not favor.},
+  arxiv     = {2210.05662},
+  tldr        = {Mirror quantifies how much recommender systems manipulate user preference: more clicks do not necessarily mean a better understanding of users.},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@article{zhu2023diffusionsurvey,
+  abbr      = {arXiv},
+  title     = {Diffusion Models for Reinforcement Learning: A Survey},
+  author    = {Zhu, Zhengbang and Zhao, Hanye and He, Haoran and Zhong, Yichao and Zhang, Shenyu and Yu, Yong and Zhang, Weinan},
+  journal   = {arXiv preprint arXiv:2311.01223},
+  year      = {2023},
+  abstract  = {We bring a brief survey for the utilization of diffusion models in reinforcement learning (RL), containing why diffusion models can help address several long-standing challenges in RL, roles of diffusion models in existing literature, and future prospects.},
+  arxiv     = {2311.01223},
+  tldr        = {Why diffusion models help with long-standing challenges in RL, the roles they play in existing work, and where the field is heading.},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhu2023rita,
+  abbr       = {DAI},
+  title      = {RITA: Boost Driving Simulators with Realistic Interactive Traffic Flow},
+  author     = {Zhu*, Zhengbang and Zhang*, Shenyu and Zhuang*, Yuzheng and Liu, Yuecheng and Liu, Minghuan and Mao, Liyuan and Gong, Ziqing and Kai, Shixiong and Gu, Qiang and Wang, Bin and Cheng, Siyuan and Wang, Xinyu and Hao, Jianye and Yu, Yong},
+  booktitle  = {International Conference on Distributed Artificial Intelligence (DAI)},
+  year       = {2023},
+  abstract   = {We propose Realistic Interactive TrAffic flow (RITA) as an integrated component of existing driving simulators to provide traffic flow with high fidelity, diversity, and controllability for the evaluation and optimization of driving strategies.},
+  arxiv      = {2211.03408},
+  award      = {Best Student Paper Award at DAI 2023.},
+  award_name = {Best Student Paper},
+  annotation = {* Equal contribution},
+  tldr        = {Realistic interactive traffic flow with high fidelity, diversity, and controllability, built as a component of existing driving simulators.},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@inproceedings{liu2022depo,
+  abbr      = {ICML},
+  title     = {Plan Your Target and Learn Your Skills: Transferable State-Only Imitation Learning via Decoupled Policy Optimization},
+  author    = {Liu, Minghuan and Zhu, Zhengbang and Zhuang, Yuzheng and Zhang, Weinan and Hao, Jianye and Yu, Yong and Wang, Jun},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2022},
+  abstract  = {We propose Decoupled Policy Optimization (DePO), a novel framework that explicitly decouples the state-to-action mapping policy as a high-level state planner and an inverse dynamics model. DePO allows for transferring to decision problems with different dynamics settings intuitively and generalizing the planner on out-of-demo state regions.},
+  arxiv     = {2203.02214},
+  code      = {https://github.com/apexrl/DePO},
+  website   = {https://decoupled-policy-optimization.github.io/},
+  tldr        = {DePO decouples a policy into a high-level state planner and an inverse dynamics model, so the planner transfers across dynamics and generalizes beyond the demonstrations.},
+  selected    = {true},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhou2020smarts,
+  abbr       = {CoRL},
+  title      = {SMARTS: Scalable Multi-agent Reinforcement Learning Training School for Autonomous Driving},
+  author     = {Zhou, Ming and Luo, Jun and Villella, Julian and Yang, Yaodong and Rusu, David and Miao, Jiayu and Zhang, Weinan and Alban, Montgomery and Fadakar, Iman and Chen, Zheng and Huang, Aurora Chongxi and Wen, Ying and Hassanzadeh, Kimia and Graves, Daniel and Chen, Dong and Zhu, Zhengbang and Nguyen, Nhat and Elsayed, Mohamed and Shao, Kun and Ahilan, Sanjeevan and Zhang, Baokuan and Wu, Jiannan and Fu, Zhengang and Rezaee, Kasra and Yadmellat, Peyman and Rohani, Mohsen and Nieves, Nicolas Perez and Ni, Yihan and Banijamali, Seyedershad and Rivers, Alexander Cowen and Tian, Zheng and Palenicek, Daniel and Zhang, Hongbo and Liu, Wulong and Hao, Jianye and Wang, Jun},
+  booktitle  = {Conference on Robot Learning (CoRL)},
+  year       = {2020},
+  abstract   = {We develop an open-source platform, SMARTS (Scalable Multi-Agent RL Training School), that is dedicated to bringing together scalable multi-agent learning and scalable simulation of realistic driving interaction.},
+  arxiv      = {2010.09776},
+  code       = {https://github.com/huawei-noah/SMARTS},
+  award      = {Best System Paper Award at CoRL 2020.},
+  award_name = {Best System Paper},
+  tldr        = {An open-source platform that brings together scalable multi-agent learning and scalable simulation of realistic driving interaction.},
+  bibtex_show = {true}
+}
+
+@inproceedings{sun2020weakly,
+  abbr      = {ACCV},
+  title     = {Weakly-supervised Reconstruction of 3D Objects with Large Shape Variation from Single In-the-Wild Images},
+  author    = {Sun, Shichen and Zhu, Zhengbang and Dai, Xiaowei and Zhao, Qijun and Li, Jing},
+  booktitle = {Asian Conference on Computer Vision (ACCV)},
+  year      = {2020},
+  abstract  = {We propose a novel 3D reconstruction framework with an efficient and effective fusion module for aggregating multi-scale features, which can reconstruct 3D objects with large shape variation from single in-the-wild images.},
+  html      = {https://openaccess.thecvf.com/content/ACCV2020/html/Sun_Weakly-supervised_Reconstruction_of_3D_Objects_with_Large_Shape_Variation_from_ACCV_2020_paper.html},
+  tldr        = {A 3D reconstruction framework with a multi-scale feature fusion module for objects with large shape variation, from a single in-the-wild image.},
+  bibtex_show = {true}
+}

@@ -1,0 +1,7 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: zbzhu.yz@outlook.com # your email address
+scholar_userid: ozatRA0AAAAJ # your Google Scholar ID
+github_username: zbzhu99 # your GitHub user name
+orcid_id: 0009-0005-9310-3598 # your ORCID ID
