@@ -158,7 +158,12 @@ a:hover {
  * Home page (compact single column)
  * ========================================================================== */
 .zb-home {
-  padding: 1.6rem 0 1rem;
+  padding: 0 0 1rem;
+}
+
+/* Theme container adds mt-5 (3rem) above content; tighten it on the home page */
+.container[role="main"]:has(> .zb-home) {
+  margin-top: 1.75rem !important;
 }
 
 /* ---------- Header ---------- */
