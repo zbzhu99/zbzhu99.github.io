@@ -166,8 +166,20 @@ a:hover {
   margin-top: 1.75rem !important;
 }
 
-/* ---------- Header ---------- */
+/* ---------- Intro: heading, bio and portrait ---------- */
+.zb-intro {
+  display: grid;
+  grid-template:
+    "heading portrait" auto
+    "bio     portrait" auto
+    "links   portrait" 1fr
+    / minmax(0, 1fr) 180px;
+  align-items: start;
+  column-gap: 1.8rem;
+}
+
 .zb-head {
+  grid-area: heading;
   margin-bottom: 1rem;
 }
 
@@ -190,11 +202,10 @@ a:hover {
   font-weight: 500;
 }
 
-/* ---------- Intro: bio + floating portrait ---------- */
 .zb-portrait {
-  float: right;
+  grid-area: portrait;
   width: 180px;
-  margin: 0.2rem 0 0.8rem 1.8rem;
+  margin: 2.75rem 0 0.8rem;
   text-align: center;
 }
 
@@ -228,11 +239,20 @@ html[data-theme="dark"] .zb-portrait img {
   color: var(--zb-accent);
 }
 
+.zb-bio {
+  grid-area: bio;
+}
+
 .zb-bio p {
-  margin: 0 0 0.75rem;
+  margin: 0;
+}
+
+.zb-bio p + p {
+  margin-top: 0.75rem;
 }
 
 .zb-links {
+  grid-area: links;
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
@@ -681,14 +701,9 @@ footer a {
 }
 
 /* ---------- Entrance animation ---------- */
-.zb-head,
 .zb-intro,
 .zb-section {
   animation: zb-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
-}
-
-.zb-intro {
-  animation-delay: 0.05s;
 }
 
 .zb-section {
@@ -708,11 +723,16 @@ footer a {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 576px) {
+  .zb-intro {
+    display: flow-root;
+  }
+
   .zb-name {
     font-size: 1.9rem;
   }
 
   .zb-portrait {
+    float: right;
     width: 110px;
     margin: 0 0 0.5rem 1rem;
   }

@@ -3,19 +3,19 @@ layout: default
 ---
 {%- comment -%}
   Home page layout (site-local, not a gem override). Compact single column.
-  Sections: header + bio (page content) with floating portrait, selected publications, experience, service.
+  Sections: header + bio (page content) with portrait, selected publications, experience, service.
   Data: page.hero (front matter), _data/experience.yml, _data/service.yml, _bibliography/papers.bib.
 {%- endcomment -%}
 {%- assign h = page.hero -%}
 <div class="zb-home">
-  <header class="zb-head">
-    <h1 class="zb-name">{{ site.first_name }} {{ site.last_name }}</h1>
-    <p class="zb-role">
-      {{ h.position }} &nbsp;·&nbsp; <a href="{{ h.affiliation_url }}">{{ h.affiliation }}</a>
-    </p>
-  </header>
+  <section class="zb-intro">
+    <header class="zb-head">
+      <h1 class="zb-name">{{ site.first_name }} {{ site.last_name }}</h1>
+      <p class="zb-role">
+        {{ h.position }} &nbsp;·&nbsp; <a href="{{ h.affiliation_url }}">{{ h.affiliation }}</a>
+      </p>
+    </header>
 
-  <section class="zb-intro clearfix">
     <figure class="zb-portrait">
       <img src="{{ h.portrait | prepend: 'assets/img/' | relative_url }}" alt="Portrait of {{ site.first_name }} {{ site.last_name }}" width="180" height="225">
       <figcaption>
