@@ -158,12 +158,15 @@ a:hover {
  * Home page (compact single column)
  * ========================================================================== */
 .zb-home {
-  padding: 0 0 1rem;
+  padding: 0;
 }
 
-/* Theme container adds mt-5 (3rem) above content; tighten it on the home page */
-.container[role="main"]:has(> .zb-home) {
-  margin-top: 1.75rem !important;
+/* Theme container adds mt-5 (3rem !important inside Tailwind's @layer components);
+ * match @layer components so this !important rule overrides it on all pages. */
+@layer components {
+  .container.mt-5[role="main"] {
+    margin-top: 1.75rem !important;
+  }
 }
 
 /* ---------- Intro: heading, bio and portrait ---------- */
@@ -434,7 +437,7 @@ ol.zb-timeline::before {
 
 .zb-service li {
   display: grid;
-  grid-template-columns: 11rem minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   gap: 1rem;
   align-items: baseline;
   padding: 0.3rem 0;
@@ -480,6 +483,10 @@ ol.zb-timeline::before {
 /* =============================================================================
  * Publications (home + /publications/)
  * ========================================================================== */
+.zb-home .publications {
+  margin-top: 0;
+}
+
 .publications ol.bibliography {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -694,6 +701,17 @@ footer.fixed-bottom {
   background: transparent !important;
   color: var(--zb-ink-faint) !important;
   border-top: 1px solid var(--zb-rule);
+}
+
+footer.sticky-bottom {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+@layer components {
+  footer.sticky-bottom.mt-5 {
+    margin-top: 2rem !important;
+  }
 }
 
 footer a {
